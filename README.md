@@ -2,6 +2,8 @@
 
 A comprehensive, entertaining guide to logic programming that compares and contrasts Prolog, Mercury, and miniKanren.
 
+*This book is dedicated to my friend Georgiy Treyvus.*
+
 ## 📚 About This Book
 
 This book teaches logic programming to programmers who've spent their careers thinking imperatively. Through humor, practical examples, and a progressive learning path, it transforms how you think about computation—from telling computers *how* to do things to describing *what* you want.
